@@ -1,0 +1,2 @@
+/Users/karhuiyap/Desktop/flutter project/food/android/app/.cxx/Debug/1p59313k/x86_64/CMakeFiles/edit_cache.dir
+/Users/karhuiyap/Desktop/flutter project/food/android/app/.cxx/Debug/1p59313k/x86_64/CMakeFiles/rebuild_cache.dir

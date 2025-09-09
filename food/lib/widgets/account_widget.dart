@@ -1,0 +1,33 @@
+
+
+import 'package:flutter/material.dart';
+import 'package:food/utils/dimension.dart';
+import 'package:food/widgets/app_icon.dart';
+import 'package:food/widgets/big_text.dart';
+
+class AccountWidgets extends StatelessWidget {
+  AppIcon? appIcon;
+  Bigtext bigtext;
+  AccountWidgets({super.key, this.appIcon, required this.bigtext});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: EdgeInsets.only(left: Dimensions.width20,top: Dimensions.width10,bottom: Dimensions.width10  ),
+      child: Row(
+        children: [
+          appIcon!,
+          SizedBox(width:Dimensions.width10),
+          bigtext
+      ],),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        boxShadow: [BoxShadow(
+          blurRadius: 1,
+          offset: Offset(0, 2),
+          color: Colors.grey.withOpacity(0.2),
+          )]
+      ),
+    );
+  }
+}
